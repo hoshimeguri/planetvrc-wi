@@ -1,7 +1,7 @@
 {
     "schemaVersion": 2,
     "managedBy": "planetvrc-weekly-wall-newspaper",
-    "releaseId": "79b16308-5a59-4cde-bfdc-25265dc08c92",
+    "releaseId": "b46d01b9-fa3c-4183-997f-e85c9a32e9dd",
     "enabled": true,
     "regions": [
         {
@@ -227,31 +227,20 @@
         {
             "page": 3,
             "enabled": true,
-            "label": "セセノラ試着ワールド Sesenola_AvatarTrial",
+            "label": "Birth – Horror",
             "x": 0.0087890625,
             "y": 0.1691404901622367840108296377366059459745883941650390625,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_ab64aa32-c05a-482c-8b20-8030f99191ce"
-        },
-        {
-            "page": 3,
-            "enabled": true,
-            "label": "ハロウィンの巣 – Halloween DJ Party",
-            "x": 0.0087890625,
-            "y": 0.3165343458750431437920269672758877277374267578125,
-            "width": 0.982421875,
-            "height": 0.1422160856057990974132820838349289260804653167724609375,
-            "action": "world_portal",
-            "targetId": "wrld_807cada1-0be0-4178-9aa6-d634dcc602f4"
+            "targetId": "wrld_2d126f4e-b3cd-497a-b8cd-e52bb1bae3bc"
         },
         {
             "page": 3,
             "enabled": true,
             "label": "E S C A P I S M",
             "x": 0.0087890625,
-            "y": 0.463928201587849475817648681186255998909473419189453125,
+            "y": 0.3165343458750431437920269672758877277374267578125,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
@@ -260,24 +249,35 @@
         {
             "page": 3,
             "enabled": true,
-            "label": "［期間限定公開］マヌカボチャ畑 ⁄ Manuka Pumpkin Field",
+            "label": "TARTARUS",
+            "x": 0.0087890625,
+            "y": 0.463928201587849475817648681186255998909473419189453125,
+            "width": 0.982421875,
+            "height": 0.1422160856057990974132820838349289260804653167724609375,
+            "action": "world_portal",
+            "targetId": "wrld_63a3921b-4412-4858-ae96-d38a7edc95d0"
+        },
+        {
+            "page": 3,
+            "enabled": true,
+            "label": "＠kissaten – RELAX TALK STAY",
             "x": 0.0087890625,
             "y": 0.61132205730065580784327039509662427008152008056640625,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_5c8bdc4f-4ada-4f66-9289-5497ec01c874"
+            "targetId": "wrld_90bdd0bd-9911-456a-90ed-3e50fe5673c4"
         },
         {
             "page": 3,
             "enabled": true,
-            "label": "茜色に沈むころ",
+            "label": "歸路",
             "x": 0.0087890625,
             "y": 0.758715913013462195380043340264819562435150146484375,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_9d82a99a-bab3-49ce-be42-41b3f01127f9"
+            "targetId": "wrld_38f8404b-d240-4e97-9b0a-e76165bf64dd"
         },
         {
             "page": 4,
