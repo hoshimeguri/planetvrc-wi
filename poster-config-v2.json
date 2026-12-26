@@ -1,7 +1,7 @@
 {
     "schemaVersion": 2,
     "managedBy": "planetvrc-weekly-wall-newspaper",
-    "releaseId": "6c9db943-bfe0-495f-b12d-0c326641c88b",
+    "releaseId": "a1ba3e8e-7d9c-4e32-a793-0f7937709966",
     "enabled": true,
     "regions": [
         {
@@ -227,57 +227,57 @@
         {
             "page": 3,
             "enabled": true,
-            "label": "【2人用】マーダーミステリー「DevilMay」",
+            "label": "仄暗いその隙間から",
             "x": 0.0087890625,
             "y": 0.1691404901622367840108296377366059459745883941650390625,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_bb17a2a9-593b-497b-9086-137fdae70c65"
+            "targetId": "wrld_4058b794-e805-4fcb-829a-3b4b9a320dfb"
         },
         {
             "page": 3,
             "enabled": true,
-            "label": "送り火",
+            "label": "night room",
             "x": 0.0087890625,
             "y": 0.3165343458750431437920269672758877277374267578125,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_feee3448-e297-41f9-b3b9-ce38a9b4ddb5"
+            "targetId": "wrld_1df69c68-b6c1-465b-b4c4-ab8a3070e532"
         },
         {
             "page": 3,
             "enabled": true,
-            "label": "Snowfall",
+            "label": "今年のツリーはよく燃える – Christmas Tree Bonfire",
             "x": 0.0087890625,
             "y": 0.463928201587849475817648681186255998909473419189453125,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_3478dd7b-51d9-4b8c-b314-5fa1193c2f52"
+            "targetId": "wrld_285b31b7-ff85-4e9c-a101-217e70ebab8d"
         },
         {
             "page": 3,
             "enabled": true,
-            "label": "ワロタ広場 – TOPIC MATCHING WORLD -［JP］",
+            "label": "-yuuri-白い世界のひとりごと",
             "x": 0.0087890625,
             "y": 0.61132205730065580784327039509662427008152008056640625,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_f1de61d5-0d13-407a-bf7a-95b8d28c2a18"
+            "targetId": "wrld_dc457090-5c90-4afe-8c2a-4351eeb7872c"
         },
         {
             "page": 3,
             "enabled": true,
-            "label": "Apricity",
+            "label": "Cozy Noël ～雪降る夜の甘い夢～",
             "x": 0.0087890625,
             "y": 0.758715913013462195380043340264819562435150146484375,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_f1dedf94-6b6f-4a8c-a54f-be5e26558b72"
+            "targetId": "wrld_f080583f-8d1d-4801-85fa-d1539609dcb5"
         },
         {
             "page": 4,
