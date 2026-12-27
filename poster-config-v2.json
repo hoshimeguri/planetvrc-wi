@@ -1,7 +1,7 @@
 {
     "schemaVersion": 2,
     "managedBy": "planetvrc-weekly-wall-newspaper",
-    "releaseId": "a1ba3e8e-7d9c-4e32-a793-0f7937709966",
+    "releaseId": "c1e3e440-83d0-4066-aede-9f7ab18580bb",
     "enabled": true,
     "regions": [
         {
@@ -227,13 +227,13 @@
         {
             "page": 3,
             "enabled": true,
-            "label": "仄暗いその隙間から",
+            "label": "送り火",
             "x": 0.0087890625,
             "y": 0.1691404901622367840108296377366059459745883941650390625,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_4058b794-e805-4fcb-829a-3b4b9a320dfb"
+            "targetId": "wrld_feee3448-e297-41f9-b3b9-ce38a9b4ddb5"
         },
         {
             "page": 3,
@@ -249,35 +249,35 @@
         {
             "page": 3,
             "enabled": true,
-            "label": "今年のツリーはよく燃える – Christmas Tree Bonfire",
+            "label": "Arknights – Ursus North ｜ ТУНДРА",
             "x": 0.0087890625,
             "y": 0.463928201587849475817648681186255998909473419189453125,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
-            "targetId": "wrld_285b31b7-ff85-4e9c-a101-217e70ebab8d"
-        },
-        {
-            "page": 3,
-            "enabled": true,
-            "label": "-yuuri-白い世界のひとりごと",
-            "x": 0.0087890625,
-            "y": 0.61132205730065580784327039509662427008152008056640625,
-            "width": 0.982421875,
-            "height": 0.1422160856057990974132820838349289260804653167724609375,
-            "action": "world_portal",
-            "targetId": "wrld_dc457090-5c90-4afe-8c2a-4351eeb7872c"
+            "targetId": "wrld_3a23af62-d196-4f18-a924-92ae31bbcb6d"
         },
         {
             "page": 3,
             "enabled": true,
             "label": "Cozy Noël ～雪降る夜の甘い夢～",
             "x": 0.0087890625,
-            "y": 0.758715913013462195380043340264819562435150146484375,
+            "y": 0.61132205730065580784327039509662427008152008056640625,
             "width": 0.982421875,
             "height": 0.1422160856057990974132820838349289260804653167724609375,
             "action": "world_portal",
             "targetId": "wrld_f080583f-8d1d-4801-85fa-d1539609dcb5"
+        },
+        {
+            "page": 3,
+            "enabled": true,
+            "label": "めるぅりぃクリスマス – Merrryyy Christmas",
+            "x": 0.0087890625,
+            "y": 0.758715913013462195380043340264819562435150146484375,
+            "width": 0.982421875,
+            "height": 0.1422160856057990974132820838349289260804653167724609375,
+            "action": "world_portal",
+            "targetId": "wrld_3d6ad517-c1a8-4910-ad9c-327d0d674ca7"
         },
         {
             "page": 4,
